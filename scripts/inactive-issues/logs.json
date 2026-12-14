@@ -113,5 +113,15 @@
     "checkedAt": "2026-10-26",
     "commentAdded": false,
     "assignees": "fqixiang"
+  },
+  "https://github.com/sodascience/soda_llm_infra_guide/issues/4": {
+    "checkedAt": "2026-12-14",
+    "commentAdded": false,
+    "assignees": "Empty"
+  },
+  "https://github.com/sodascience/soda_llm_infra_guide/issues/3": {
+    "checkedAt": "2026-12-14",
+    "commentAdded": false,
+    "assignees": "Empty"
   }
 }
